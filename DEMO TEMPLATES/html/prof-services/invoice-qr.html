@@ -1,5 +1,5 @@
 <!--
-  Portwood DocGen DEMO — Invoice with QR Pay-Link (HTML -> PDF)   [requires v3.15+]
+  Portwood DocGen DEMO — Invoice with QR Website Link (HTML -> PDF)   [requires v3.15+]
   Base object: Opportunity   Child loop: OpportunityLineItems
   Showcases barcodes/QR in HTML templates (new in v3.15): {*Account.Website:qr}
   renders as a scannable QR in the PDF. Also: line-item loop, SUM total, currency.
@@ -51,8 +51,8 @@
         <table class="pay"><tr>
           <td style="vertical-align:middle;">{*Account.Website:qr:150}</td>
           <td style="vertical-align:middle;padding-left:10px;">
-            <strong>Scan to pay online</strong><br/>
-            <span class="muted">Point your phone camera at the code to open the secure payment portal.</span>
+            <strong>Scan to visit the customer's website</strong><br/>
+            <span class="muted">Point your phone camera at the code to open the billed customer's website.</span>
           </td>
         </tr></table>
       </td>

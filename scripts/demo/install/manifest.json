@@ -948,14 +948,14 @@
 
         {
             "key": "ps-invoice-html",
-            "name": "Invoice with QR Pay-Link (HTML)",
+            "name": "Invoice with QR Website Link (HTML)",
             "file": "html/prof-services/invoice-qr.html",
             "type": "HTML",
             "output": "PDF",
             "baseObject": "Opportunity",
             "category": "Professional Services",
             "titleFormat": "Invoice (HTML) - {Name}",
-            "description": "A branded HTML invoice with line items, totals, and a scannable QR pay-link rendered right in the PDF (v3.15+).",
+            "description": "A branded HTML invoice with line items, totals, and a scannable QR link to the billed customer's website rendered right in the PDF (v3.15+).",
             "pageSize": "Letter",
             "orientation": "Portrait",
             "testRecordSoql": "SELECT Id FROM Opportunity WHERE Name = 'Northwind — Annual Supply Agreement' LIMIT 1",

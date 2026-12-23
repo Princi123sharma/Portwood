@@ -46,7 +46,7 @@ authoring rules specific to these examples are in `DATA-DICTIONARY.md`.
 | Prof. Services | Statement of Work              | line items, fees, **signatures**                  |
 | Prof. Services | Sales Proposal                 | exec summary, **pipeline bar chart**, SUM/COUNT   |
 | Prof. Services | Engagement Letter              | letter format, **signature + date**               |
-| Prof. Services | Invoice with QR Pay-Link       | line items, **QR code**, SUM total                |
+| Prof. Services | Invoice with QR Website Link   | line items, **QR code**, SUM total                |
 | Manufacturing  | Packing Slip                   | ship-to, **checkbox column**, qty totals          |
 | Manufacturing  | Wholesale Price List           | family-grouped list, zebra rows                   |
 | Manufacturing  | Price List with Barcodes       | **barcode per row**, catalog loop                 |
